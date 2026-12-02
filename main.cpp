@@ -29,20 +29,34 @@ void binomial_small() {
     (void)result;
 }
 
+void absolute_diff() {
+    int a = 41, b = 90;
+    int diff = (a > b) ? (a - b) : (b - a);
+    (void)diff;
+}
+
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
 extern "C" int misty_thicket();
-extern "C" void clever_orbit();
-extern "C" void lucid_grove();
-extern "C" void radiant_meadow();
-extern "C" void lucid_meadow();
+extern "C" void serene_compass();
+extern "C" void clever_spruce();
+extern "C" void cedar_thorn();
+extern "C" void sable_marble();
 
 int main() {
     double_value();
     factorial_sum();
     alternate_sum();
     binomial_small();
-    clever_orbit();
-    lucid_grove();
-    radiant_meadow();
-    lucid_meadow();
+    absolute_diff();
+    max_of_two();
+    serene_compass();
+    clever_spruce();
+    cedar_thorn();
+    sable_marble();
     return misty_thicket();
 }
