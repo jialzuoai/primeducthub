@@ -41,11 +41,25 @@ void max_of_two() {
     (void)m;
 }
 
+void integer_power() {
+    int base = 2, exp = 8;
+    int power = 1;
+    for (int i = 0; i < exp; ++i) power *= base;
+    (void)power;
+}
+
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
 extern "C" int misty_thicket();
-extern "C" void serene_compass();
-extern "C" void clever_spruce();
-extern "C" void cedar_thorn();
-extern "C" void sable_marble();
+extern "C" void gentle_quartz();
+extern "C" void quiet_signal();
 
 int main() {
     double_value();
@@ -54,9 +68,9 @@ int main() {
     binomial_small();
     absolute_diff();
     max_of_two();
-    serene_compass();
-    clever_spruce();
-    cedar_thorn();
-    sable_marble();
+    integer_power();
+    count_spaces();
+    gentle_quartz();
+    quiet_signal();
     return misty_thicket();
 }
